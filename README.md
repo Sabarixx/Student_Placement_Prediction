@@ -30,8 +30,6 @@ A machine learning project that predicts whether a student is likely to get plac
 
 ---
 
-## 📂 Input Features
-
 ## 📂 Dataset
 
 A dataset of **~45,000 student records**, with 14 input features used to predict placement outcome:
@@ -62,23 +60,9 @@ Raw student data (45K records, 14 features) → Data cleaning & preprocessing �
 
 **Detailed Steps:**
 1. 📥 Load and explore ~45,000 student records across 14 features
-2. 🧹 Clean and preprocess the data — encode categorical columns (`Gender`, `Degree`, `Branch`)
+2. 🧹 Clean and preprocess the data — handle missing values and encode categorical columns (`Gender`, `Degree`, `Branch`)
 3. ✂️ Split data into training and test sets
 4. 🌲 Train a Random Forest Classifier using all 14 features
-5. 📊 Evaluate performance on the test set
-6. 🎯 Use the trained model to predict placement outcomes for new students
----
-
-## 🏗️ Approach
-
-**Flow:**
-Raw student data → Data cleaning & preprocessing → Train/test split → Random Forest training → Model evaluation → Placement prediction
-
-**Detailed Steps:**
-1. 📥 Load and explore the student dataset
-2. 🧹 Clean and preprocess the data (handle missing values, encode categorical features)
-3. ✂️ Split data into training and test sets
-4. 🌲 Train a Random Forest Classifier on the training set
 5. 📊 Evaluate performance on the test set
 6. 🎯 Use the trained model to predict placement outcomes for new students
 
@@ -92,12 +76,16 @@ Raw student data → Data cleaning & preprocessing → Train/test split → Rand
 - pandas, NumPy, scikit-learn, matplotlib/seaborn
 
 ### 🔧 Setup
+```bash
+pip install pandas numpy scikit-learn matplotlib seaborn jupyter
+jupyter notebook ml_project.ipynb
+```
 ---
 
 ## 🧩 Developer Guidance & Improvements
 
 ### 🚀 Improvement Ideas
-- 📊 Compare Random Forest against other algorithms (Logistic Regression, KNN, Decision Tree) — similar to the comparison approach used in [MLForge](https://github.com/Sabarixx/mlforge)
+- 📊 Compare Random Forest against other algorithms (Logistic Regression, KNN, Decision Tree) — similar to the comparison approach used in [MLForge](https://github.com/Sabarixx/ML_Forge)
 - 🎯 Add hyperparameter tuning (GridSearchCV) to improve accuracy
 - 🌐 Wrap the model in a simple API/web interface for live predictions
 - 📈 Add feature importance visualization to interpret what drives placement outcomes
@@ -120,5 +108,5 @@ This project applies core supervised machine learning concepts — data preproce
 
 ## 👤 Author
 
-**Sabarish** — B.Tech Computer Science, Sathyabama Institute of Science and Technology
-🔗 [GitHub](https://github.com/sabarixx)
+**Sabarish E** — B.E. Computer Science and Engineering, Sathyabama Institute of Science and Technology  
+🔗 [GitHub](https://github.com/Sabarixx) · Licensed under the [MIT License](LICENSE)
